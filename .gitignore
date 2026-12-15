@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Generated raw data & local DuckDB warehouse
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
